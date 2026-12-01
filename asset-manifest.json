@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/goit-react-hw-05-movies/static/css/main.8cd641c5.css",
-    "main.js": "/goit-react-hw-05-movies/static/js/main.4e7fb5ab.js",
+    "main.js": "/goit-react-hw-05-movies/static/js/main.33fadcb1.js",
     "static/css/819.74a60ccc.chunk.css": "/goit-react-hw-05-movies/static/css/819.74a60ccc.chunk.css",
     "static/js/819.6aebe198.chunk.js": "/goit-react-hw-05-movies/static/js/819.6aebe198.chunk.js",
     "static/css/115.17bf0624.chunk.css": "/goit-react-hw-05-movies/static/css/115.17bf0624.chunk.css",
@@ -15,8 +15,8 @@
     "static/js/399.fa53a576.chunk.js": "/goit-react-hw-05-movies/static/js/399.fa53a576.chunk.js",
     "static/css/69.fe9cd171.chunk.css": "/goit-react-hw-05-movies/static/css/69.fe9cd171.chunk.css",
     "static/js/69.026202a5.chunk.js": "/goit-react-hw-05-movies/static/js/69.026202a5.chunk.js",
-    "static/css/995.21c059c4.chunk.css": "/goit-react-hw-05-movies/static/css/995.21c059c4.chunk.css",
-    "static/js/995.82cfbf78.chunk.js": "/goit-react-hw-05-movies/static/js/995.82cfbf78.chunk.js",
+    "static/css/995.2d0e08e3.chunk.css": "/goit-react-hw-05-movies/static/css/995.2d0e08e3.chunk.css",
+    "static/js/995.2916c349.chunk.js": "/goit-react-hw-05-movies/static/js/995.2916c349.chunk.js",
     "static/css/345.17bf0624.chunk.css": "/goit-react-hw-05-movies/static/css/345.17bf0624.chunk.css",
     "static/js/345.422b10ea.chunk.js": "/goit-react-hw-05-movies/static/js/345.422b10ea.chunk.js",
     "static/css/847.038c7df4.chunk.css": "/goit-react-hw-05-movies/static/css/847.038c7df4.chunk.css",
@@ -30,7 +30,7 @@
     "static/media/no_image.jpg": "/goit-react-hw-05-movies/static/media/no_image.26d5e32e1f3f8947039a.jpg",
     "index.html": "/goit-react-hw-05-movies/index.html",
     "main.8cd641c5.css.map": "/goit-react-hw-05-movies/static/css/main.8cd641c5.css.map",
-    "main.4e7fb5ab.js.map": "/goit-react-hw-05-movies/static/js/main.4e7fb5ab.js.map",
+    "main.33fadcb1.js.map": "/goit-react-hw-05-movies/static/js/main.33fadcb1.js.map",
     "819.74a60ccc.chunk.css.map": "/goit-react-hw-05-movies/static/css/819.74a60ccc.chunk.css.map",
     "819.6aebe198.chunk.js.map": "/goit-react-hw-05-movies/static/js/819.6aebe198.chunk.js.map",
     "115.17bf0624.chunk.css.map": "/goit-react-hw-05-movies/static/css/115.17bf0624.chunk.css.map",
@@ -44,8 +44,8 @@
     "399.fa53a576.chunk.js.map": "/goit-react-hw-05-movies/static/js/399.fa53a576.chunk.js.map",
     "69.fe9cd171.chunk.css.map": "/goit-react-hw-05-movies/static/css/69.fe9cd171.chunk.css.map",
     "69.026202a5.chunk.js.map": "/goit-react-hw-05-movies/static/js/69.026202a5.chunk.js.map",
-    "995.21c059c4.chunk.css.map": "/goit-react-hw-05-movies/static/css/995.21c059c4.chunk.css.map",
-    "995.82cfbf78.chunk.js.map": "/goit-react-hw-05-movies/static/js/995.82cfbf78.chunk.js.map",
+    "995.2d0e08e3.chunk.css.map": "/goit-react-hw-05-movies/static/css/995.2d0e08e3.chunk.css.map",
+    "995.2916c349.chunk.js.map": "/goit-react-hw-05-movies/static/js/995.2916c349.chunk.js.map",
     "345.17bf0624.chunk.css.map": "/goit-react-hw-05-movies/static/css/345.17bf0624.chunk.css.map",
     "345.422b10ea.chunk.js.map": "/goit-react-hw-05-movies/static/js/345.422b10ea.chunk.js.map",
     "847.038c7df4.chunk.css.map": "/goit-react-hw-05-movies/static/css/847.038c7df4.chunk.css.map",
@@ -58,6 +58,6 @@
   },
   "entrypoints": [
     "static/css/main.8cd641c5.css",
-    "static/js/main.4e7fb5ab.js"
+    "static/js/main.33fadcb1.js"
   ]
 }
