@@ -46,7 +46,7 @@ const MainPoster = ({onLoaded}) => {
   return (
     <section className="mainPosterSection">
       {highlight ? (
-        <div className="imageWrapper">
+        <div className="imageWrapper" key={highlight.id}>
           <img
             className="mainImgCover"
             src={
