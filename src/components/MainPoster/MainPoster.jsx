@@ -8,7 +8,7 @@ import Trailers from "components/Trailer/Trailer";
 import url from '../Images/icons.svg';
 import "./MainPoster.css";
 
-const MainPoster = () => {
+const MainPoster = ({onLoaded}) => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const [main, setMain] = useState([]);
@@ -54,6 +54,7 @@ const MainPoster = () => {
               highlight.backdrop_path
             }
             alt={highlight.name}
+            onLoad={onLoaded}
           />
           <div className="movieInfos">
             <div className="movieButtons">

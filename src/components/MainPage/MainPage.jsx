@@ -18,6 +18,7 @@ const MainPage = () => {
   const [scrollAmount, setScrollAmount] = useState(0);
   const ref = useRef(null);
   const navigate = useNavigate();
+  const [posterLoaded, setPosterLoaded] = useState(false);
 
  useEffect(() => {
   const fetchResponse = async () => {
@@ -63,7 +64,12 @@ const scroll = (dir) => {
 
   return (
     <section className="mainSection">
-       <MainPoster/>
+      {!posterLoaded && <div className="posterPlaceholder"></div>}
+
+      <div style={{ display: posterLoaded ? "block" : "none" }}>
+        <MainPoster onLoaded={() => setPosterLoaded(true)} />
+      </div>
+        
       <div className="genresSection">
         <div>
           <h2 className="sectionTitle">choose the type of film you liked</h2>
